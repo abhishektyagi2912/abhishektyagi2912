@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 520" width="1280" height="520" role="img" aria-label="Abhishek Tyagi — Software Developer">
+<style>/* ---------- Avatar motion ---------- */
+
+.av-head,
+.av-blink,
+.av-breathe,
+.av-nod,
+.av-type-l,
+.av-type-r,
+.av-sway,
+.av-bubble,
+.av-steam path {
+  transform-box: fill-box;
+}
+
+.av-breathe {
+  transform-origin: 50% 100%;
+  animation: av-breathe 5s cubic-bezier(0.45, 0, 0.55, 1) infinite;
+}
+@keyframes av-breathe {
+  0%, 100% { transform: translateY(0) scaleY(1); }
+  50% { transform: translateY(-1.5px) scaleY(1.004); }
+}
+
+.av-head {
+  transform-origin: 50% 95%;
+  animation: av-head 8s cubic-bezier(0.45, 0, 0.55, 1) infinite;
+}
+@keyframes av-head {
+  0%, 100% { transform: rotate(0deg); }
+  35% { transform: rotate(-1.8deg); }
+  70% { transform: rotate(1.2deg); }
+}
+
+.av-nod {
+  transform-origin: 50% 95%;
+  animation: av-nod 3s cubic-bezier(0.45, 0, 0.55, 1) infinite;
+}
+@keyframes av-nod {
+  0%, 100% { transform: rotate(0deg) translateY(0); }
+  50% { transform: rotate(1deg) translateY(1px); }
+}
+
+.av-blink {
+  transform-origin: 50% 50%;
+  animation: av-blink 4.6s infinite;
+}
+@keyframes av-blink {
+  0%, 93%, 100% { transform: scaleY(1); }
+  95.5% { transform: scaleY(0.1); }
+}
+
+.av-type-l,
+.av-type-r {
+  transform-origin: 0% 0%;
+  animation: av-type 0.55s cubic-bezier(0.45, 0, 0.55, 1) infinite alternate;
+}
+.av-type-r {
+  transform-origin: 100% 0%;
+  animation-delay: 0.27s;
+}
+@keyframes av-type {
+  from { transform: translateY(0) rotate(0deg); }
+  to { transform: translateY(-2px) rotate(-1deg); }
+}
+
+.av-sway {
+  transform-origin: 50% 100%;
+  animation: av-sway 5s cubic-bezier(0.45, 0, 0.55, 1) infinite;
+}
+@keyframes av-sway {
+  0%, 100% { transform: rotate(-2.5deg); }
+  50% { transform: rotate(2.5deg); }
+}
+
+.av-bubble {
+  transform-origin: 50% 50%;
+  animation: av-bubble 3.6s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+@keyframes av-bubble {
+  0% { transform: translateY(8px) scale(0.8); opacity: 0; }
+  20%, 70% { transform: translateY(0) scale(1); opacity: 1; }
+  100% { transform: translateY(-14px) scale(0.9); opacity: 0; }
+}
+
+.av-steam path {
+  animation: av-steam 4s ease-in-out infinite;
+  opacity: 0;
+}
+.av-steam path:nth-child(2) { animation-delay: 1.3s; }
+.av-steam path:nth-child(3) { animation-delay: 2.6s; }
+@keyframes av-steam {
+  0% { transform: translateY(6px); opacity: 0; }
+  40% { opacity: 0.55; }
+  100% { transform: translateY(-14px); opacity: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) { [class^="av-"], [class*=" av-"], .av-steam path { animation: none !important; } }</style>
+<style>
+  .t { font-family: Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #111111; }
+  .m { font-family: Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #6b6a65; }
+  .pulse { animation: pulse 1.6s ease-in-out infinite } @keyframes pulse { 50% { opacity: .35 } }
+</style>
+<defs><clipPath id="card"><rect width="1280" height="520" rx="28"/></clipPath>
+<radialGradient id="spot" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#ffffff"/><stop offset="100%" stop-color="#ffffff" stop-opacity="0"/></radialGradient></defs>
+<g clip-path="url(#card)">
+  <rect width="1280" height="520" fill="#f5f4f0"/>
+  <circle cx="1000" cy="300" r="300" fill="url(#spot)"/>
+  <text class="t" x="64" y="72" font-size="15" font-weight="700" letter-spacing="2.4">ABHISHEK TYAGI</text>
+  <g ><circle class="pulse" cx="70" cy="113" r="4" fill="#2fbf71"/><text class="m" x="84" y="118" font-size="15" font-weight="500">Software Developer · India · open to remote</text></g>
+  <text class="t" x="56" y="300" font-size="132" font-weight="900" letter-spacing="-7">ABHISHEK</text>
+  <text class="t" x="56" y="410" font-size="132" font-weight="900" letter-spacing="-7">TYAGI</text>
+  <text class="m" x="470" y="330" font-size="17" font-weight="600" letter-spacing="1.4">©2026</text>
+  <text class="m" x="64" y="470" font-size="17">Developer at <tspan class="t" font-weight="600">Culture Holidays</tspan> · Founder of <tspan class="t" font-weight="600">TechyznCode</tspan> · Creator of <tspan class="t" font-weight="600">Zenhabicto</tspan></text>
+  <g><svg x="790" y="18" width="420" height="651" viewBox="0 0 400 620"><defs><radialGradient id="av-skin-_R_0_" cx="38%" cy="32%" r="75%"><stop offset="0%" stop-color="#EDBB95"></stop><stop offset="55%" stop-color="#E0A982"></stop><stop offset="100%" stop-color="#C98D66"></stop></radialGradient><linearGradient id="av-shirt-_R_0_" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FAF2D8"></stop><stop offset="60%" stop-color="#F2E8C8"></stop><stop offset="100%" stop-color="#DED1A8"></stop></linearGradient><linearGradient id="av-jeans-_R_0_" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#3A4256"></stop><stop offset="100%" stop-color="#232836"></stop></linearGradient><linearGradient id="av-blazer-_R_0_" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#3A3E47"></stop><stop offset="55%" stop-color="#2C2F36"></stop><stop offset="100%" stop-color="#212328"></stop></linearGradient><linearGradient id="av-laptop-_R_0_" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#D9DCE2"></stop><stop offset="100%" stop-color="#A3A8B2"></stop></linearGradient><linearGradient id="av-table-_R_0_" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#DCA56E"></stop><stop offset="100%" stop-color="#C2864F"></stop></linearGradient></defs><ellipse cx="200" cy="598" rx="118" ry="12" fill="#000" opacity="0.07"></ellipse><path d="M144 410 L199 414 L195 566 L160 566 Z" fill="url(#av-jeans-_R_0_)"></path><path d="M201 414 L256 410 L240 566 L205 566 Z" fill="url(#av-jeans-_R_0_)"></path><path d="M200 426 L200 474" stroke="#232836" stroke-width="2"></path><path d="M152 560 L196 560 C202 560 205 571 203 580 L138 580 C134 571 141 560 152 560 Z" fill="#fff" stroke="#DADADA" stroke-width="1.5"></path><rect x="136" y="578" width="69" height="9" rx="4" fill="#E6E6E6"></rect><path d="M152 572 Q170 568 186 574" stroke="#111" stroke-width="2.5" fill="none" stroke-linecap="round"></path><path d="M204 560 L248 560 C259 560 266 571 262 580 L197 580 C195 571 198 560 204 560 Z" fill="#fff" stroke="#DADADA" stroke-width="1.5"></path><rect x="195" y="578" width="69" height="9" rx="4" fill="#E6E6E6"></rect><path d="M214 574 Q230 568 248 572" stroke="#111" stroke-width="2.5" fill="none" stroke-linecap="round"></path><g class="av-breathe"><rect x="186" y="196" width="28" height="46" rx="8" fill="#C98D66"></rect><ellipse cx="200" cy="224" rx="14" ry="5" fill="#A96E4E" opacity="0.35"></ellipse><path d="M136 250 C160 236 182 232 200 232 C218 232 240 236 264 250 L272 420 C240 431 160 431 128 420 Z" fill="url(#av-shirt-_R_0_)"></path><path d="M132 404 C170 414 230 414 268 404" stroke="#DED1A8" stroke-width="3" fill="none"></path><path d="M181 234 Q200 254 219 234" stroke="#C4B68A" stroke-width="4" fill="none" stroke-linecap="round"></path><path d="M184 236 Q200 248 216 236 Z" fill="#C98D66"></path><path d="M136 250 C150 242 166 236 181 234 L195 332 L188 430 C160 431 140 427 128 420 Z" fill="url(#av-blazer-_R_0_)"></path><path d="M264 250 C250 242 234 236 219 234 L205 332 L212 430 C240 431 260 427 272 420 Z" fill="url(#av-blazer-_R_0_)"></path><path d="M181 234 L195 332 L168 286 L176 254 Z" fill="#3A3E47"></path><path d="M219 234 L205 332 L232 286 L224 254 Z" fill="#3A3E47"></path><path d="M195 332 L168 286 M205 332 L232 286" stroke="#212328" stroke-width="1.5"></path><path d="M150 372 L180 372 M220 372 L250 372" stroke="#212328" stroke-width="2" stroke-linecap="round"></path><path d="M181 234 L176 254 L168 286 M219 234 L224 254 L232 286" stroke="#4A4F5A" stroke-width="1.2" fill="none" stroke-linecap="round"></path><circle cx="208" cy="360" r="3.5" fill="#15161A"></circle><circle cx="208" cy="392" r="3.5" fill="#15161A"></circle><path d="M258 248 C281 252 297 270 299 302 L270 310 L262 262 Z" fill="#2C2F36"></path><path d="M284 302 L288 348" stroke="#2C2F36" stroke-width="28" stroke-linecap="round"></path><path d="M288 350 L258 356" stroke="#2C2F36" stroke-width="26" stroke-linecap="round"></path><g class="av-steam" stroke="#B9B4AA" stroke-width="3" fill="none" stroke-linecap="round"><path d="M228 282 C222 274 234 268 228 258"></path><path d="M238 284 C232 274 244 266 238 254"></path><path d="M248 282 C242 274 254 268 248 258"></path></g><path d="M218 304 L254 304 L249 366 L223 366 Z" fill="#fff" stroke="#E3E3E3" stroke-width="1.5"></path><path d="M220 322 L252 322 L250 344 L222 344 Z" fill="#A9774E"></path><rect x="214" y="296" width="44" height="10" rx="4" fill="#F6F6F6" stroke="#DADADA" stroke-width="1.5"></rect><rect x="221" y="290" width="30" height="8" rx="3" fill="#EFEFEF" stroke="#DADADA" stroke-width="1.5"></rect><g fill="#E0A982" stroke="#C98D66" stroke-width="1.5"><rect x="222" y="336" width="26" height="9" rx="4.5"></rect><rect x="221" y="345" width="27" height="9" rx="4.5"></rect><rect x="222" y="354" width="25" height="9" rx="4.5"></rect></g><ellipse cx="252" cy="352" rx="13" ry="15" fill="#E0A982"></ellipse><path d="M131 276 L101 306" stroke="#2C2F36" stroke-width="30" stroke-linecap="round"></path><g><animateTransform attributeName="transform" type="rotate" values="0 101 306; -13 101 306; 4 101 306; -8 101 306; 0 101 306; 0 101 306" keyTimes="0; 0.13; 0.27; 0.39; 0.52; 1" calcMode="spline" keySplines="0.45 0 0.55 1; 0.45 0 0.55 1; 0.45 0 0.55 1; 0.45 0 0.55 1; 0 0 1 1" dur="5s" repeatCount="indefinite"></animateTransform><path d="M91 236 L89 214" stroke="#E0A982" stroke-width="20" stroke-linecap="round"></path><path d="M101 306 L92 244" stroke="#2C2F36" stroke-width="27" stroke-linecap="round"></path><path d="M78 240 L106 236" stroke="#F7F5EF" stroke-width="4" stroke-linecap="round"></path><rect x="76" y="222" width="26" height="10" rx="3" fill="#1A1A1A" transform="rotate(-6 89 227)"></rect><circle cx="89" cy="227" r="5.5" fill="#D9C08A" stroke="#1A1A1A" stroke-width="1.5"></circle><rect x="78" y="217" width="23" height="3" rx="1.5" fill="#E8692E" transform="rotate(-6 89 218)"></rect><g transform="translate(89 214) scale(1.32)"><g><path d="M-10 0 C-13 -8 -16 -18 -16 -30 L-16 -44 C-16 -49.5 -8.5 -49.5 -8.5 -44 L-8.5 -35 L-8 -35 L-8 -54 C-8 -59.5 -0.5 -59.5 -0.5 -54 L-0.5 -36 L0 -36 L0 -58 C0 -63.5 7.5 -63.5 7.5 -58 L7.5 -36 L7.75 -36 L7.75 -53 C7.75 -58.5 15.25 -58.5 15.25 -53 L15.25 -25 C19 -28 24 -34 28 -34 C32.5 -34 33.5 -29.5 30.5 -25.5 C25.5 -17.5 20 -10 13 -4 C12 -2 11 0 10 0 Z" fill="#E0A982" stroke="#C98D66" stroke-width="1.2" stroke-linejoin="round"></path><g stroke="#C98D66" stroke-width="1.1" fill="none" stroke-linecap="round"><path d="M-8.25 -35 L-8.25 -31 M-0.25 -36 L-0.25 -32 M7.6 -36 L7.6 -32"></path><path d="M-11 -22 Q-2 -19 9 -24" opacity="0.7"></path><path d="M8 -8 Q12 -14 14 -22" opacity="0.6"></path></g><g fill="#EDBB95" opacity="0.8"><ellipse cx="-12.25" cy="-45.5" rx="2.4" ry="2"></ellipse><ellipse cx="-4.25" cy="-55.5" rx="2.4" ry="2"></ellipse><ellipse cx="3.75" cy="-59.5" rx="2.4" ry="2"></ellipse><ellipse cx="11.5" cy="-54.5" rx="2.4" ry="2"></ellipse></g></g></g></g><path d="M142 248 C120 252 104 268 98 290 L126 302 L140 262 Z" fill="#2C2F36"></path><g transform="translate(200 138)"><g class="av-head"><ellipse cx="-57" cy="6" rx="10" ry="14" fill="#C98D66"></ellipse><ellipse cx="57" cy="6" rx="10" ry="14" fill="#C98D66"></ellipse><path d="M-59 0 Q-62 6 -58 13" stroke="#A96E4E" stroke-width="2" fill="none" stroke-linecap="round"></path><path d="M59 0 Q62 6 58 13" stroke="#A96E4E" stroke-width="2" fill="none" stroke-linecap="round"></path><path d="M-56 -20 C-56 -64 56 -64 56 -20 L56 10 C56 48 30 74 0 74 C-30 74 -56 48 -56 10 Z" fill="url(#av-skin-_R_0_)"></path><path d="M-57 -14 L-49 -16 L-49 16 L-57 10 Z" fill="#2B1F19"></path><path d="M57 -14 L49 -16 L49 16 L57 10 Z" fill="#2B1F19"></path><path d="M-56 2 C-56 52 -30 84 0 84 C30 84 56 52 56 2 C52 22 45 32 35 37 C23 31 11 29 0 30 C-11 29 -23 31 -35 37 C-45 32 -52 22 -56 2 Z" fill="#2B1F19"></path><path d="M-22 40 C-13 31 -4 35 0 37 C4 35 13 31 22 40 C14 43 6 42 0 41 C-6 42 -14 43 -22 40 Z" fill="#1A120E"></path><path d="M-11 49 Q0 59 11 49 Q0 54 -11 49 Z" fill="#B8645A"></path><ellipse cx="-36" cy="22" rx="8" ry="4.5" fill="#E8846E" opacity="0.3"></ellipse><ellipse cx="36" cy="22" rx="8" ry="4.5" fill="#E8846E" opacity="0.3"></ellipse><path d="M-1 4 C-3 14 -9 22 -6 26 C-3 29 3 29 7 26" stroke="#A96E4E" stroke-width="2.5" fill="none" stroke-linecap="round"></path><g class="av-blink"><g style="transition:transform 0.15s ease-out"><ellipse cx="-25" cy="2" rx="5.5" ry="6.5" fill="#22160F"></ellipse><ellipse cx="25" cy="2" rx="5.5" ry="6.5" fill="#22160F"></ellipse><circle cx="-23" cy="0" r="1.9" fill="#fff"></circle><circle cx="27" cy="0" r="1.9" fill="#fff"></circle></g></g><path d="M-41 -20 Q-28 -28 -12 -21" stroke="#1E1511" stroke-width="5" fill="none" stroke-linecap="round"></path><path d="M12 -21 Q28 -28 41 -20" stroke="#1E1511" stroke-width="5" fill="none" stroke-linecap="round"></path><g stroke="#141414" stroke-width="3.5" fill="#ffffff" fill-opacity="0.14"><rect x="-44" y="-12" width="36" height="27" rx="8"></rect><rect x="8" y="-12" width="36" height="27" rx="8"></rect></g><path d="M-8 -2 Q0 -7 8 -2" stroke="#141414" stroke-width="3" fill="none"></path><path d="M-44 -4 L-56 -7 M44 -4 L56 -7" stroke="#141414" stroke-width="3" stroke-linecap="round"></path><path d="M-38 -6 L-30 -9 M14 -6 L22 -9" stroke="#fff" stroke-width="2" stroke-linecap="round" opacity="0.7"></path><path d="M-60 -8 C-70 -46 -60 -86 -30 -98 C-8 -108 22 -108 42 -96 C66 -82 72 -46 60 -8 C58 -26 52 -38 44 -44 C38 -36 24 -36 14 -46 C6 -36 -14 -34 -26 -42 C-36 -34 -48 -24 -60 -8 Z" fill="#1E1511"></path><path d="M-52 -66 C-58 -96 -32 -114 -10 -104 C0 -120 32 -118 40 -100 C58 -98 68 -78 60 -58 Z" fill="#1E1511"></path><path d="M-28 -42 C-18 -60 6 -62 16 -46 C4 -53 -10 -51 -28 -42 Z" fill="#1E1511"></path><g stroke="#41302699" stroke-width="3" fill="none" stroke-linecap="round"><path d="M-32 -88 Q-14 -100 4 -92"></path><path d="M12 -98 Q30 -102 42 -86"></path><path d="M-48 -58 Q-42 -76 -26 -82"></path><path d="M30 -70 Q44 -72 52 -56"></path></g></g></g></g></svg></g>
+</g>
+</svg>
