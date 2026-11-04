@@ -17,8 +17,9 @@
 **I build products end to end — backend systems, clean interfaces, and the animation layer most teams skip.**
 
 - 💼 Software Developer at **Culture Holidays**
-- 🎓 Founder of **[TechyznCode](https://techyzncode.com)** — full-stack, AI & system design, taught simply
-- 🎮 Creator of **[Zenhabicto](https://zenhabicto.com)** — a gamified habit app, live on Android
+- 🎓 Creator of **[TechyznCode](https://techyzncode.com)** — full-stack, AI & system design, taught simply
+- 🎮 Creator of **[Zenhabicto](https://zenhabicto.com)** — a gamified habit app, live on Android under Techyzncode
+- 🎮 Creator of **[Focusburg](https://focusburg.com)** — a cozy 3d enviornment for study and virtual world where u can talk to other people.
 
 ## `(02)` Stack
 
