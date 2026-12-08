@@ -26,8 +26,12 @@
 ![React](https://img.shields.io/badge/React-111111?style=flat-square&logo=react&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-111111?style=flat-square&logo=nextdotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-111111?style=flat-square&logo=typescript&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind-111111?style=flat-square&logo=tailwindcss&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-111111?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-111111?style=flat-square&logo=express&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-111111?style=flat-square&logo=mongodb&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-111111?style=flat-square&logo=socketdotio&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-111111?style=flat-square&logo=flutter&logoColor=white) ![Python](https://img.shields.io/badge/Python-111111?style=flat-square&logo=python&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-111111?style=flat-square&logo=tensorflow&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-111111?style=flat-square&logo=amazonwebservices&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-111111?style=flat-square&logo=docker&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-111111?style=flat-square&logo=redis&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-111111?style=flat-square&logo=firebase&logoColor=white)
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=abhishektyagi2912&show_icons=true&hide_border=true&bg_color=f5f4f0&title_color=111111&text_color=6b6a65&icon_color=e8692e&border_radius=16" alt="GitHub stats" />
+  <img width="49%" src="./assets/stats.svg" alt="GitHub stats" />
   <img width="49%" src="https://streak-stats.demolab.com/?user=abhishektyagi2912&hide_border=true&background=f5f4f0&ring=111111&fire=e8692e&currStreakNum=111111&currStreakLabel=111111&sideNums=111111&sideLabels=6b6a65&dates=6b6a65&stroke=e0ded6&border_radius=16" alt="GitHub streak" />
+</p>
+
+<p align="center">
+  <img width="99%" src="./assets/languages.svg" alt="Top languages" />
 </p>
 
 ## `(03)` Let's build something.
