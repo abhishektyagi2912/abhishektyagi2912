@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195" role="img" aria-label="GitHub stats for abhishektyagi2912">
+<style>
+  text{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif}
+  .num{font-size:26px;font-weight:700;fill:#111111}
+  .lbl{font-size:12px;fill:#6b6a65}
+  .ttl{font-size:11px;font-weight:700;letter-spacing:2px;fill:#111111}
+  .cell{opacity:0;animation:in .6s ease forwards}
+  @keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+</style>
+<rect width="495" height="195" rx="16" fill="#f5f4f0"/>
+<circle cx="30" cy="27" r="4" fill="#e8692e"/>
+<text x="42" y="31" class="ttl">GITHUB STATS</text>
+<line x1="173" y1="44" x2="173" y2="177" stroke="#e0ded6"/><line x1="322" y1="44" x2="322" y2="177" stroke="#e0ded6"/>
+<g class="cell" style="animation-delay:0ms">
+      <text x="98.5" y="70" text-anchor="middle" class="num">951</text>
+      <text x="98.5" y="90" text-anchor="middle" class="lbl">Commits (12 mo)</text></g>
+<g class="cell" style="animation-delay:90ms">
+      <text x="247.5" y="70" text-anchor="middle" class="num">408</text>
+      <text x="247.5" y="90" text-anchor="middle" class="lbl">Pull requests</text></g>
+<g class="cell" style="animation-delay:180ms">
+      <text x="396.5" y="70" text-anchor="middle" class="num">38</text>
+      <text x="396.5" y="90" text-anchor="middle" class="lbl">Stars earned</text></g>
+<g class="cell" style="animation-delay:270ms">
+      <text x="98.5" y="140" text-anchor="middle" class="num">90</text>
+      <text x="98.5" y="160" text-anchor="middle" class="lbl">Public repos</text></g>
+<g class="cell" style="animation-delay:360ms">
+      <text x="247.5" y="140" text-anchor="middle" class="num">952</text>
+      <text x="247.5" y="160" text-anchor="middle" class="lbl">Contributions (12 mo)</text></g>
+<g class="cell" style="animation-delay:450ms">
+      <text x="396.5" y="140" text-anchor="middle" class="num">23</text>
+      <text x="396.5" y="160" text-anchor="middle" class="lbl">Followers</text></g>
+</svg>
