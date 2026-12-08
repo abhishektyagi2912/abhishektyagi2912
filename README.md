@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.svg" width="100%" alt="Abhishek Tyagi — Software Developer at Culture Holidays, Founder of TechyznCode, Creator of Zenhabicto" />
+  <img src="./assets/banner.svg" width="100%" alt="Abhishek Tyagi — Software Developer, Creator of TechyznCode, Zenhabicto &amp; Focusburg" />
 </p>
 
 <p align="center">
