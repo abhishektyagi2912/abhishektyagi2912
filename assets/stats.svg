@@ -12,7 +12,7 @@
 <text x="42" y="31" class="ttl">GITHUB STATS</text>
 <line x1="173" y1="44" x2="173" y2="177" stroke="#e0ded6"/><line x1="322" y1="44" x2="322" y2="177" stroke="#e0ded6"/>
 <g class="cell" style="animation-delay:0ms">
-      <text x="98.5" y="70" text-anchor="middle" class="num">951</text>
+      <text x="98.5" y="70" text-anchor="middle" class="num">1,016</text>
       <text x="98.5" y="90" text-anchor="middle" class="lbl">Commits (12 mo)</text></g>
 <g class="cell" style="animation-delay:90ms">
       <text x="247.5" y="70" text-anchor="middle" class="num">408</text>
@@ -24,7 +24,7 @@
       <text x="98.5" y="140" text-anchor="middle" class="num">90</text>
       <text x="98.5" y="160" text-anchor="middle" class="lbl">Public repos</text></g>
 <g class="cell" style="animation-delay:360ms">
-      <text x="247.5" y="140" text-anchor="middle" class="num">952</text>
+      <text x="247.5" y="140" text-anchor="middle" class="num">1,017</text>
       <text x="247.5" y="160" text-anchor="middle" class="lbl">Contributions (12 mo)</text></g>
 <g class="cell" style="animation-delay:450ms">
       <text x="396.5" y="140" text-anchor="middle" class="num">23</text>
