@@ -11,11 +11,11 @@
 <circle cx="38" cy="33" r="4" fill="#e8692e"/>
 <text x="50" y="37" class="ttl">TOP LANGUAGES</text>
 <clipPath id="r"><rect x="32" y="62" width="936" height="12" rx="6"/></clipPath>
-<g clip-path="url(#r)"><g class="bar"><rect x="32.00" y="62" width="316.17" height="12" fill="#DA5B0B"/><rect x="350.17" y="62" width="229.71" height="12" fill="#3572A5"/><rect x="581.88" y="62" width="117.09" height="12" fill="#f1e05a"/><rect x="700.97" y="62" width="96.12" height="12" fill="#663399"/><rect x="799.08" y="62" width="52.29" height="12" fill="#e34c26"/><rect x="853.37" y="62" width="50.77" height="12" fill="#3178c6"/><rect x="906.14" y="62" width="35.42" height="12" fill="#f34b7d"/><rect x="943.56" y="62" width="22.44" height="12" fill="#b07219"/></g></g>
+<g clip-path="url(#r)"><g class="bar"><rect x="32.00" y="62" width="315.88" height="12" fill="#DA5B0B"/><rect x="349.88" y="62" width="229.50" height="12" fill="#3572A5"/><rect x="581.38" y="62" width="116.98" height="12" fill="#f1e05a"/><rect x="700.37" y="62" width="96.02" height="12" fill="#663399"/><rect x="798.39" y="62" width="52.36" height="12" fill="#e34c26"/><rect x="852.75" y="62" width="51.45" height="12" fill="#3178c6"/><rect x="906.19" y="62" width="35.39" height="12" fill="#f34b7d"/><rect x="943.58" y="62" width="22.42" height="12" fill="#b07219"/></g></g>
 <circle cx="37" cy="108" r="5" fill="#DA5B0B"/>
       <text x="50" y="112"><tspan class="nm">Jupyter Notebook</tspan><tspan class="pc" dx="8">34.0%</tspan></text>
 <circle cx="271" cy="108" r="5" fill="#3572A5"/>
-      <text x="284" y="112"><tspan class="nm">Python</tspan><tspan class="pc" dx="8">24.8%</tspan></text>
+      <text x="284" y="112"><tspan class="nm">Python</tspan><tspan class="pc" dx="8">24.7%</tspan></text>
 <circle cx="505" cy="108" r="5" fill="#f1e05a"/>
       <text x="518" y="112"><tspan class="nm">JavaScript</tspan><tspan class="pc" dx="8">12.7%</tspan></text>
 <circle cx="739" cy="108" r="5" fill="#663399"/>
@@ -23,7 +23,7 @@
 <circle cx="37" cy="138" r="5" fill="#e34c26"/>
       <text x="50" y="142"><tspan class="nm">HTML</tspan><tspan class="pc" dx="8">5.8%</tspan></text>
 <circle cx="271" cy="138" r="5" fill="#3178c6"/>
-      <text x="284" y="142"><tspan class="nm">TypeScript</tspan><tspan class="pc" dx="8">5.6%</tspan></text>
+      <text x="284" y="142"><tspan class="nm">TypeScript</tspan><tspan class="pc" dx="8">5.7%</tspan></text>
 <circle cx="505" cy="138" r="5" fill="#f34b7d"/>
       <text x="518" y="142"><tspan class="nm">C++</tspan><tspan class="pc" dx="8">4.0%</tspan></text>
 <circle cx="739" cy="138" r="5" fill="#b07219"/>
